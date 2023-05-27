@@ -1,7 +1,7 @@
 ## `ItemOverrideDataProvider`
-There is a data provider offered with this mod, if you're not creating your own item override provider and are just adding compat/creating compat with other mods, but want it to be as painless as possible. Thank you!
+There is a data provider offered in the API for datagenning any item model overrides, along with a few helper methods for the included override providers. Thank you for using this mod!
 
-## Quick Start
+## Quick Start for Creating an `ItemOverrideProvider`
 To create your own `ItemOverrideProvider` you need to write a provider and its codec and register a provider type. Pretty simple!
 
 1. Create a class implementing `ItemOverrideProvider`
