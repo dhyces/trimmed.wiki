@@ -1,3 +1,6 @@
+## Custom armor materials
+Mojang uses an internal `Map<ArmorMaterials, String>` to map armor materials to an alternate asset name so that, for example, a diamond trim used on diamond armor can use a different, darker asset. With Trimmed, you use a client-map located in `maps/unchecked/armor_material_overrides/` with the file name of the trim material. So if you add a trim material `mymod:ender`, you would create the map `mymod:maps/unchecked/armor_material_overrides/ender.json`. In this map you put key-value entries of the 'armor material name' -> 'overridden asset name'. Here's an [example](https://github.com/dhyces/trimmed/blob/1.20/Forge/TestMod/src/generated/resources/assets/trimmed_testmod/maps/unchecked/armor_material_overrides/adamantium.json) from the test mod.
+
 ## `ItemOverrideDataProvider`
 There is a data provider offered in the API for datagenning any item model overrides, along with a few helper methods for the included override providers. Thank you for using this mod!
 
