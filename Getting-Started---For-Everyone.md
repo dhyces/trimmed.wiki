@@ -1,3 +1,4 @@
+# WARNING: This page is outdated. Some of the steps that it advises are no longer necessary.
 # Welcome to Trimmed!
 This system was primarily for the new armor trim system coming in 1.20, since there's not a good way for multiple different sources to add new overrides to a single model, but it can be used in many other ways as well. The following features exist within Trimmed:
 - Item overrides: Trimmed lets you specify item overrides in a separate file in `models/item/overrides`. This lets multiple sources add item model overrides to any item model.
